@@ -1,0 +1,38 @@
+/* Site de l'appli : aucune ressource externe (pas de police ni de statistiques chargées ailleurs). */
+:root {
+  --fond: #f7f5f0;
+  --carte: #ffffff;
+  --texte: #1f2a2c;
+  --gris: #5d6a6c;
+  --accent: #0e7c86;
+  --bord: #e2ddd3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #141a1b;
+    --carte: #1d2526;
+    --texte: #e8eeee;
+    --gris: #a3b0b1;
+    --accent: #5cc4cc;
+    --bord: #2c3738;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+header img { width: 56px; height: 56px; border-radius: 14px; }
+h1 { font-size: 1.7rem; margin: 0; }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; }
+p, li { color: var(--texte); }
+.sous { color: var(--gris); margin-top: 0.25rem; }
+.carte { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 4px 18px; margin: 16px 0; }
+a { color: var(--accent); }
+nav { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--bord); color: var(--gris); font-size: 0.95rem; }
+nav a { margin-right: 14px; }
+.a-remplir { background: #ffe58a; color: #3a2f00; padding: 0 4px; border-radius: 4px; }
